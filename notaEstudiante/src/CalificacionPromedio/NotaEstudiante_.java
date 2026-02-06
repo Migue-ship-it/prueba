@@ -8,7 +8,7 @@ public class NotaEstudiante_ {
 			//variables usadas durante el programa (declaradas sin aplicar la construccion var
 			System.out.println("Su edad: ");
 			var edad = lector.nextInt();
-			System.out.println("Digite sus calificaciones para mostrar su nota definitiva en Tecnologia: ");
+			System.out.println("Digite sus 3 calificaciones para mostrar su nota definitiva en Tecnologia (pulse enter para cada nota): ");
 			var primeranota = lector.nextDouble();
 			System.out.print("");
 			var segundanota = lector.nextDouble();
